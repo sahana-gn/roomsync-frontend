@@ -1,0 +1,26 @@
+.account-page {
+  max-width: 40rem;
+  margin-inline: auto;
+  padding-block: 1rem;
+}
+
+.account-page h1 {
+  margin: 0;
+  font-size: clamp(2rem, 4vw, 3rem);
+  line-height: 1.2;
+}
+
+.account-page p {
+  overflow-wrap: anywhere;
+}
+
+.account-page [role="alert"] {
+  color: #b42318;
+}
+
+.account-page-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+  margin-top: 1.75rem;
+}
