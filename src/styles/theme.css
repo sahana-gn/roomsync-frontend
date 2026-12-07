@@ -1,0 +1,146 @@
+:root {
+  color-scheme: dark;
+
+  --color-background: #090917;
+  --color-text: #f2efff;
+  --color-muted: #aaa5bf;
+  --color-accent: #b89aff;
+  --color-accent-dark: #cfbaff;
+  --color-border: #38304f;
+  --color-card: #171329;
+  --color-card-text: #f2efff;
+  --color-card-muted: #c7bedf;
+
+  color: var(--color-text);
+  background: var(--color-background);
+}
+
+body {
+  background: var(--color-background);
+}
+
+:root .site-shell {
+  background:
+    radial-gradient(
+      ellipse at 85% 15%,
+      rgb(104 65 190 / 16%),
+      transparent 50%
+    ),
+    var(--color-background);
+}
+
+:root .site-layout {
+  border-color: #29233f;
+  background: linear-gradient(135deg, #101020, #141026);
+}
+
+:root .site-layout::before {
+  background: #7040c4;
+  opacity: 0.12;
+}
+
+:root .site-header {
+  border-color: var(--color-border);
+}
+
+/* Purple-to-blue heading accents */
+:root .heading-accent,
+:root .login-page-intro h1 span {
+  background: linear-gradient(100deg, #c2a4ff, #a58aff, #7bc5ff);
+  background-clip: text;
+  -webkit-background-clip: text;
+  color: transparent;
+}
+
+/* Information and authentication cards */
+:root .home-card {
+  border-color: #4a386d;
+  background: linear-gradient(135deg, #211839, #151326);
+}
+
+:root .login-page-card {
+  border-color: var(--color-border);
+  background: linear-gradient(145deg, #1a162c, #12111f);
+  box-shadow: 0 1rem 4rem rgb(111 63 187 / 14%);
+}
+
+:root .home-card-details {
+  border-color: #433657;
+}
+
+/* Inputs */
+:root .form-input {
+  border-color: #45395f;
+  background: #0e0d1b;
+  color: var(--color-text);
+}
+
+:root .form-input:focus-visible {
+  border-color: var(--color-accent);
+  outline-color: rgb(184 154 255 / 30%);
+}
+
+:root .form-input:disabled {
+  background: #211c30;
+  color: var(--color-muted);
+}
+
+:root .form-input[aria-invalid="true"] {
+  border-color: #ff9b9b;
+}
+
+:root .form-error,
+:root .account-page [role="alert"] {
+  color: #ffb4b4;
+}
+
+:root .login-form-alert {
+  border-color: #80444f;
+  background: #321c29;
+  color: #ffd0d0;
+}
+
+/* Primary buttons */
+:root .button {
+  border-color: #c1a5ff;
+  background: linear-gradient(110deg, #dccbff, #b493ef);
+  color: #211333;
+  box-shadow: 0 0.4rem 1.5rem rgb(148 100 230 / 12%);
+}
+
+:root .button:not(:disabled):hover {
+  border-color: #e1d2ff;
+  background: linear-gradient(110deg, #e8dcff, #c4a8fa);
+  color: #211333;
+}
+
+/* Secondary buttons and navigation */
+:root .button-secondary,
+:root .button-text {
+  background: transparent;
+  color: var(--color-text);
+  box-shadow: none;
+}
+
+:root .button-secondary {
+  border-color: #514264;
+}
+
+:root .button-text {
+  border-color: transparent;
+}
+
+:root .button-secondary:not(:disabled):hover,
+:root .button-text:not(:disabled):hover {
+  background: rgb(184 154 255 / 10%);
+  color: var(--color-accent-dark);
+}
+
+:root .button-text:not(:disabled):hover {
+  border-color: transparent;
+}
+
+:root .skip-link {
+  background: #211a35;
+  color: var(--color-text);
+}

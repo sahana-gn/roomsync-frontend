@@ -1,0 +1,20 @@
+.signup-form {
+  display: grid;
+  gap: 1.25rem;
+  width: 100%;
+}
+
+.signup-form-alert {
+  padding: 0.875rem 1rem;
+  border: 1px solid #80444f;
+  border-radius: 0.75rem;
+  background: #321c29;
+  color: #ffd0d0;
+  font-size: 0.875rem;
+  overflow-wrap: anywhere;
+}
+
+.signup-form > .button {
+  width: 100%;
+  margin-top: 0.25rem;
+}

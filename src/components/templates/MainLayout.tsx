@@ -1,12 +1,15 @@
 import type { ReactNode } from 'react';
+import { Link } from 'react-router';
 import { Brand } from '../atoms/Brand';
-import { Button } from '../atoms/Button';
+import { useAuth } from '../../hooks/useAuth';
 
 type MainLayoutProps = {
   children: ReactNode;
 };
 
 export function MainLayout({ children }: MainLayoutProps) {
+  const { user, isLoading, sessionError } = useAuth();
+
   return (
     <div className="site-shell">
       <a className="skip-link" href="#main-content">
@@ -18,17 +21,27 @@ export function MainLayout({ children }: MainLayoutProps) {
           <Brand />
 
           <nav className="site-nav" aria-label="Main navigation">
-            <a className="nav-link" href="#roomsync-idea">
+            <Link className="nav-link" to="/#roomsync-idea">
               How it works
-            </a>
+            </Link>
 
-            <Button className="button-text" disabled>
-              Log in
-            </Button>
+            {!isLoading && !sessionError && (
+              user ? (
+                <Link className="button button-small" to="/account">
+                  My account
+                </Link>
+              ) : (
+                <>
+                  <Link className="button button-text" to="/login">
+                    Log in
+                  </Link>
 
-            <Button className="button-small" disabled>
-              Get started
-            </Button>
+                  <Link className="button button-small" to="/signup">
+                    Get started
+                  </Link>
+                </>
+              )
+            )}
           </nav>
         </header>
 

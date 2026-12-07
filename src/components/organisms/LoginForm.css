@@ -1,0 +1,20 @@
+.login-form {
+  display: grid;
+  gap: 1.25rem;
+  width: 100%;
+}
+
+.login-form-alert {
+  padding: 0.875rem 1rem;
+  border: 1px solid #f0b4ae;
+  border-radius: 0.75rem;
+  background: #fff2f0;
+  color: #9c241b;
+  font-size: 0.875rem;
+  overflow-wrap: anywhere;
+}
+
+.login-form > .button {
+  width: 100%;
+  margin-top: 0.25rem;
+}
